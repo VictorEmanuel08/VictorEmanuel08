@@ -1,89 +1,154 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:1a1a6e,100:0a0a2e&height=220&section=header&text=Victor%20Emanuel&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Front%20End%20Developer%20%7C%20ReactJS%20·%20TypeScript%20·%20Tailwind%20·%20FlutterFlow&descAlignY=58&descSize=15&descColor=c0cdff" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:0a0a2e&height=200&section=header&text=Victor%20Moura&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Computer%20Engineer&descAlignY=60&descSize=18" width="100%"/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=800&color=79C0FF&center=true&vCenter=true&width=620&lines=Transformando+ideias+em+solucoes;ReactJS+%7C+TypeScript+%7C+TailwindCSS;Automacao+%7C+Power+BI+%7C+FlutterFlow;Engenheiro+da+Computacao+%7C+UEMA" alt="Typing SVG"/>
+
+### Full Stack Developer | React · TypeScript · Node.js
+
+Building business applications, cloud solutions and AI-powered products.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/victorsantosdev00)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:victorem3181@gmail.com)
+
 </div>
+
+## About Me
+
+I am a Full Stack Developer with a Bachelor's degree in Computer Engineering from the State University of Maranhão (UEMA), Brazil.
+
+My experience includes developing business applications from requirements gathering and technical planning to implementation, deployment and maintenance.
+
+I have worked on approximately six corporate systems, in addition to automation solutions, supporting an estimated 30–50 users across five business areas.
+
+- End-to-end software development
+- Frontend and backend engineering
+- REST API integrations
+- Cloud computing and serverless applications
+- AI-powered features and process automation
+- Business intelligence and data visualization
+- Production application monitoring and maintenance
+
+Based in São Luís, Brazil.
+
+Open to remote and international opportunities.
+
+## Technical Skills
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,angular,html,css,tailwind,vite&perline=10"/>
+
+React Hooks · Context API · React Hook Form · Responsive interfaces · Reusable components
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,java,spring,python,firebase,mysql&perline=10"/>
+
+REST APIs · Firebase Functions · Firestore · Firebase Authentication · MySQL
+
+### Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=gcp,firebase,githubactions,git,github&perline=10"/>
+
+- Google Cloud Platform
+- Cloud Run
+- Cloud Functions
+- Cloud Storage
+- Cloud Scheduler
+- Secret Manager
+- Firebase Hosting and Storage
+- GitHub Actions
+
+### Artificial Intelligence & Data
+
+- OpenAI
+- Anthropic Claude
+- Google Gemini
+- AI-powered application features
+- Power BI REST API
+- DAX queries
+- Data analysis and workflow automation
+
+### Development Workflow
+
+<img src="https://skillicons.dev/icons?i=figma,vscode,linux,powershell&perline=10"/>
+
+Scrum · Kanban · Jira · Requirements gathering · Software maintenance
+
+## Selected Professional Projects
+
+My professional experience includes business applications developed to address real operational needs.
+
+### Business Intelligence Platform
+
+A corporate portal that centralizes business dashboards and provides controlled access to data, including AI-assisted natural-language queries.
+
+**Technologies:** React, Node.js, Firebase, Power BI REST API, AI integration.
+
+### Editorial Management Platform
+
+A collaborative application for managing editorial workflows, projects, documents and AI-assisted content generation.
+
+**Technologies:** React, Firebase Functions, Firestore, Firebase Storage.
+
+### Application Monitoring Platform
+
+A system for monitoring application and API availability, tracking incidents and performing scheduled backend health checks.
+
+**Technologies:** React, TypeScript, Firebase Cloud Functions.
+
+### Social Media Analytics Platform
+
+A platform for collecting social media metrics, monitoring engagement and supporting editorial analysis.
+
+**Technologies:** React, TypeScript, Firebase, Instagram Graph API.
+
+### AI Tools Portal
+
+An internal web application for organizing and presenting AI tools, resources and initiatives.
+
+### Business Process Automation
+
+Python-based automation solutions designed to simplify repetitive business operations and document generation.
+
+> Some professional repositories are private. Project descriptions are limited to non-confidential information.
+
+## Education & Certifications
+
+**Bachelor's Degree in Computer Engineering**
+
+State University of Maranhão — UEMA, Brazil  
+Graduated in 2025.
+
+**Cisco Networking Academy**
+
+- CCNA: Introduction to Networks
+- CCNAv7: Switching, Routing and Wireless Essentials
+
+## Languages
+
+- Portuguese — Native
+- English — Advanced (self-assessed)
+
+## Contribution Activity
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=VictorEmanuel08&style=flat-square&color=388bfd&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VictorEmanuel08/VictorEmanuel08/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VictorEmanuel08/VictorEmanuel08/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/VictorEmanuel08/VictorEmanuel08/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
 </div>
 
-<br/>
+A significant portion of my professional development takes place in organization-owned repositories.
 
----
+[View my GitHub activity](https://github.com/VictorEmanuel08?tab=overview)
 
-### ◈ Sobre mim
+## Let's Connect
 
-```yaml
-Nome:        Victor Emanuel Santos Moura
-Cargo:       Desenvolvedor Front-End
-Formação:    Engenharia da Computação · UEMA (2025)
-Localização: São Luís, MA — Brasil
-Pesquisa:    IA & Automação · TJMA | Gamificação · LAJGAMP/UEMA
-Idiomas:     Português (nativo) · Inglês (intermediário)
-```
+- LinkedIn: [Victor Moura](https://linkedin.com/in/victorsantosdev00)
+- Email: [victorem3181@gmail.com](mailto:victorem3181@gmail.com)
 
----
-
-### ◈ Tech Stack
-
-**Frontend**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,typescript,tailwind,js,html,css,vite&perline=7" alt="Frontend"/>
-</div>
-
-**Backend & Mobile**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,angular,java,spring,flutter,firebase&perline=6" alt="Backend & Mobile"/>
-</div>
-
-**Ferramentas**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,linux,powershell&perline=6" alt="Ferramentas"/>
-</div>
-
----
-
-### ◈ Estatísticas
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VictorEmanuel08&theme=tokyonight" height="170" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VictorEmanuel08&theme=tokyonight" height="170" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=VictorEmanuel08&theme=tokyonight-duo&hide_border=true&background=0d1117&ring=79c0ff&fire=ff7b72&currStreakLabel=79c0ff&dates=8b949e&sideLabels=8b949e&stroke=21262d" height="170" alt="GitHub Streak"/>
-</div>
-
----
-
-### ◈ Grade de contribuições
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/VictorEmanuel08/VictorEmanuel08/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
-</div>
-
----
-
-### ◈ Contato
-
-<div align="center">
-  <a href="mailto:victorem3181@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-victorem3181%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/victorsantosdev00">
-    <img src="https://img.shields.io/badge/LinkedIn-victorsantosdev00-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/VictorEmanuel08">
-    <img src="https://img.shields.io/badge/GitHub-VictorEmanuel08-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a2e,35:1a1a6e,70:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a2e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
